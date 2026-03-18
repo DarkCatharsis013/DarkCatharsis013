@@ -19,7 +19,7 @@
 
 ![UDK3](https://img.shields.io/badge/UDK3-3a3a3a?style=for-the-badge&logo=unrealengine&logoColor=white)
 ![Unreal Engine 4](https://img.shields.io/badge/Unreal_Engine_4-444444?style=for-the-badge&logo=unrealengine&logoColor=white)
-![Unreal Engine 5](https://img.shields.io/badge/Unreal_Engine_5-2a3a6e?style=for-the-badge&logo=unrealengine&logoColor=white)
+![Unreal Engine 5](https://img.shields.io/badge/Unreal_Engine_5-555555?style=for-the-badge&logo=unrealengine&logoColor=white)
 
 #### DCC Tools
 
